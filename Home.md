@@ -1,33 +1,33 @@
 # Getting Started
 
 ### Get your own copy of finda
-![Fork via Github](../readme_img/fork.png)
+![Fork via Github](readme_img/fork.png)
 
 ### Add your data
 
 Open the data.geojson.template file.
 
-![Open the template file](../readme_img/open_template.png)
+![Open the template file](readme_img/open_template.png)
 
 Copy the contents of data.geojson.template.
 
-![Copy the template file](../readme_img/copy_template.png)
+![Copy the template file](readme_img/copy_template.png)
 
 Open the data.geojson file.
 
-![Open the data file](../readme_img/open_data_file.png)
+![Open the data file](readme_img/open_data_file.png)
 
 Paste.
 
-![Replace the data with your own](../readme_img/replace_data.png)
+![Replace the data with your own](readme_img/replace_data.png)
 
 Replace the brackets [] with your data.
 
-![Replace the data with your own 2](../readme_img/paste_data.png)
+![Replace the data with your own 2](readme_img/paste_data.png)
 
 Commit your changes!
 
-![Save your changes](../readme_img/commit.png)
+![Save your changes](readme_img/commit.png)
 
 ### Serve it
 
