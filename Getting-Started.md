@@ -1,5 +1,5 @@
 ### Get your own copy of finda
-![Fork via Github](/finda/readme_img/fork.png)
+![Fork via Github](finda/readme_img/fork.png)
 
 ### Add your data
 
