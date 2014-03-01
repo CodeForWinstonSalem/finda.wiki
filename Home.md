@@ -1,4 +1,4 @@
-# Getting started
+# Getting Started
 
 ### Get your own copy of finda
 ![Fork via Github](readme_img/fork.png)
