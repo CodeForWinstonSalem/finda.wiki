@@ -1,7 +1,7 @@
 # Getting Started
 
 ### Get your own copy of finda
-![Fork via Github](readme_img/fork.png)
+![Fork via Github](wiki/readme_img/fork.png)
 
 ### Add your data
 
