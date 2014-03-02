@@ -55,8 +55,8 @@ __TODO: Finish this section.__
 ### Testing
 Finda comes with a small set of unittests that you can run with Karma.
 
-### Installing Karma
+#### Installing Karma
     npm install -g karma
 
-### Running the tests
+#### Running the tests
     karma server # starts a server which automatically runs the tests
