@@ -52,8 +52,22 @@ You can edit the display of your application using `style.css` in the `styles` d
 
 __TODO: Finish this section.__
 
+### Running the server
+
+Finda doesn't come with a built-in HTTP server, but there are a couple easy ones you can use.
+
+* On OS X, the [Twisted](http://twistedmatrix.com) library is built-in, and has an easy server to use: `twistd -no web --path=. --port=8080`.
+* If you're on a system with [Node](http://nodejs.org/), you can use `http-server`:
+```
+npm install -g http-server
+http-server
+```
+* If you have [Python](http://python.org) (and most non-Windows systems do), it also comes with a simple, if not the best, server: `python -m SimpleHTTPServer 8080`
+
+Once you've started one of those programs, you should see Finda at [http://localhost:8080](http://localhost:8080)!
+
 ### Testing
-Finda comes with a small set of unittests that you can run with Karma.
+Finda comes with a set of unittests that you can run with Karma.
 
 #### Installing Karma
     npm install -g karma
