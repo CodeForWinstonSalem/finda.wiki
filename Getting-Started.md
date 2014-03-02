@@ -1,5 +1,3 @@
-# Getting Started
-
 ### Get your own copy of finda
 ![Fork via Github](wiki/readme_img/fork.png)
 
