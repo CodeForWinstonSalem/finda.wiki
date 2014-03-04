@@ -30,7 +30,7 @@ Inside the brackets add your own list of datapoints. Datapoints in geojson shoul
       },
       "properties": {
         "property1": ["apples", "oranges"],
-        "property2": "no dogs allowed,
+        "property2": "no dogs allowed",
         "property3": 14
       }
     }
