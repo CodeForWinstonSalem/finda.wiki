@@ -3,6 +3,8 @@
 
 ### Add your data
 
+Finda can only read data formatted as [geojson](http://geojson.org/geojson-spec.html). If your data is on some other format (excel file, csv) you will need to convert it before using Finda.
+
 Open the data.geojson.template file.
 
 ![Open the template file](wiki/../readme_img/open_template.png)
