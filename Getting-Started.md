@@ -29,15 +29,6 @@ Commit your changes!
 
 ### Serve it
 
-Your Finda application is working on your local computer, but it's not online yet.
+If you've forked the project on github then the hosting is already taken care of using [gh-pages](http://pages.github.com/#vanilla-step-1).
 
-If you already have a hosting service, you can use their upload manager or an FTP client to upload the files to your hosting service.
-
-If you do not have a hosting service, find and subscribe to one. [FatCow](http://www.fatcow.com/) is pretty okay. [Please][1] [don't][2] [use][3] [GoDaddy][4].
-
-[1]: http://breakupwithgodaddy.com/
-[2]: http://www.youtube.com/watch?v=_TbjSswtuNA#t=85
-[3]: http://msmagazine.com/blog/2013/02/04/top-five-sexist-super-bowl-ads-2013/
-[4]: http://www.missrepresentation.org/media/notbuyingit-godaddy-disappoints-again/
-
-Once you have a service, upload all of the files to the root folder (sometimes referred to as just '/'), or upload the entire folder to the host and configure your domain name to point to that folder.
+Navigate to http://your-github-username.github.io/finda to view your new website.
