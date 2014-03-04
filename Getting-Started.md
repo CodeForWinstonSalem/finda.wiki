@@ -9,10 +9,10 @@ To edit the data in Finda open the data.geojson file.
 
 The geojson specification requires that objcts be stored in a FeatureCollection. An empty FeatureCollection looks like this:
 
-`{`
-  `"type": "FeatureCollection", `
-  `"features": []`
-`}`
+    {
+      "type": "FeatureCollection",
+      "features": []
+    }
 
 ![Open the data file](wiki/../readme_img/open_data_file.png)
 
@@ -22,18 +22,18 @@ Paste.
 
 Replace the brackets [] with your own list of datapoint. Datapoint in geojson should look like this:
 
-`{`
-  `"type": "Feature", `
-  `"geometry": {`
-    `"type": "Point", `
-     `"coordinates": [-72.6411923, 42.3250492]`
-  `}, `
-  `"properties": {`
-    `"property1": ["apples", "oranges"],`
-    `"property2": "no dogs allowed,`
-    `"property3": 14`
-  `}`
-`}`
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-72.6411923, 42.3250492]
+      },
+      "properties": {
+        "property1": ["apples", "oranges"],
+        "property2": "no dogs allowed,
+        "property3": 14
+      }
+    }
 
 ![Replace the data with your own 2](wiki/../readme_img/paste_data.png)
 
