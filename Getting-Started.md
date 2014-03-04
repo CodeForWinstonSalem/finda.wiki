@@ -20,7 +20,7 @@ Paste.
 
 ![Replace the data with your own](wiki/../readme_img/replace_data.png)
 
-Replace the brackets [] with your own list of datapoint. Datapoint in geojson should look like this:
+Inside the brackets add your own list of datapoints. Datapoints in geojson should look like this:
 
     {
       "type": "Feature",
