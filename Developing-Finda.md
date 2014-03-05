@@ -43,10 +43,7 @@ To consume a remote URL instead of the local `data.geojson`, open up `config.jso
 
 ### Configure the application.
 
-To configure the Finda app to display your data, fill in the configuration file.
-
-__TODO: Finish this section.__
-
+To configure the elements on the page edit the [Configuration](Configuration).
 
 ### Style the application.
 
