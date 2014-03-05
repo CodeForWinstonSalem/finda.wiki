@@ -71,6 +71,10 @@ if a field has a title attribute it will be displayed after that title value, if
 
 boolean, if a field is a url it will be displayed as a hyperlink with either the title text or [link].
 
+#### image
+
+boolean, if present the value will be treated as the URL of an image.
+
 ## search
 
     "search": {
