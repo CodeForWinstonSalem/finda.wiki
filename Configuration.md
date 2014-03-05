@@ -34,11 +34,11 @@ The zoom level of the map when it first appears. In the northeast U.S., a zoom l
 
 #### maxZoom
 
-How close the user can zoom in. This is usually determined by the maximum resolution of the tileset
+How close the user can zoom in. This is usually determined by the maximum resolution of the tileset. For the default Acetete tileset, the maximum zoom level is 18.
 
 #### maxBounds
 
-The limits of where the user can scroll on the map. The two coordinates are the northwest and southeast corners of the bounding box.
+The limits of where the user can scroll on the map. The two coordinates are the northwest and southeast corners of the bounding box.  If enabled, this will also be used to limit the area searched with the geolocator.
 
 ## properties
 
@@ -86,10 +86,10 @@ The styles of the properties displayed inside the info boxes are configured in f
 ## search
 
     "search": {
-        "geosearch": true
+       "geosearch": true
     }
 
-Adds a geosearch bar at the top of the page
+Adds a geosearch bar at the top of the page if `geosearch` is true.
 
 ## facets
 
@@ -110,4 +110,4 @@ Display a selector for all the elements with the given property.
 
     "geojson_source": "data.geojson"
 
-Filename for the data to display on the map.
+Filename for the data to display on the map.  Also supports HTTP(S) URLs to get data from elsewhere on the web.
