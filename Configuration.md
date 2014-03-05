@@ -1,4 +1,4 @@
-To change visual elements of Finda the file config.json should be edited. Here is a explanation of different configuration options. 
+To change visual elements of Finda the file `config.json` should be edited. Here is a explanation of different configuration options. 
 
 # config.geojson
 
@@ -40,7 +40,9 @@ How close the user can zoom in. This is usually determined by the maximum resolu
 
 The limits of where the user can scroll on the map. The two coordinates are the northwest and southeast corners of the bounding box.
 
-## properties: How the properties in each GeoJSON feature are displayed.
+## properties
+
+How the properties in each GeoJSON feature are displayed. Each key is the name of a property, their order is the order they will be displayed on the popup. if the field is empty (null, empty string, empty list) it will not be displayed.
 
     "properties":{
         "organization_name": {},
@@ -58,7 +60,6 @@ The limits of where the user can scroll on the map. The two coordinates are the 
         "additional_notes": { "title": "Information"}
     }
 
-each key is the name of a property, their order is the order they will be displayed on the popup. if the field is empty (null, empty string, empty list) it will not be displayed.
 
 ### fields in properties:
 
@@ -69,3 +70,32 @@ if a field has a title attribute it will be displayed after that title value, if
 #### url
 
 boolean, if a field is a url it will be displayed as a hyperlink with either the title text or [link].
+
+## search
+
+    "search": {
+        "geosearch": true
+    }
+
+Adds a geosearch bar at the top of the page
+
+## facets
+
+    "facets": {
+        "youth_category": {
+            "title": "Category",
+            "type": "single"
+        },
+        "services_offered": {
+            "title": "Services",
+            "type": "list"
+        }
+    }
+
+Display a selector for all the elements with the given property.
+
+## geojson_source
+
+    "geojson_source": "data.geojson"
+
+Filename for the data to display on the map.
