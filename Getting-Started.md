@@ -49,4 +49,4 @@ Navigate to http://your-github-username.github.io/finda to view your new website
 
 ### Configure It
 
-To configure the elements on the page edit the [Configuration](wiki/Configuration).
+To configure the elements on the page edit the [Configuration](Configuration).
