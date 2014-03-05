@@ -32,6 +32,8 @@ We've collected some documentation on the pieces used in Finda at [Development R
 
 ### Add your data.
 
+(The project already has sample data, if you're just trying to get it running you can use this data.)
+
 Finda requires that your data is in GeoJSON format, since it's an open, web-friendly format.
 
 If your data is not in GeoJSON format, you might try converting it using [Ogre](http://ogre.adc4gis.com/). We haven't used it ourselves, but it seems worth a try. We'll recommend an option we've tested in the future.
