@@ -58,8 +58,13 @@ Finda doesn't come with a built-in HTTP server, but there are a couple easy ones
 * On OS X, the [Twisted](http://twistedmatrix.com) library is built-in, and has an easy server to use: `twistd -no web --path=. --port=8080`.
 * If you're on a system with [Node](http://nodejs.org/), you can use `http-server`:
 ```
+# global install
 npm install -g http-server
 http-server
+
+# local install
+npm install http-server
+node_modules/.bin/http-server
 ```
 * If you have [Python](http://python.org) (and most non-Windows systems do), it also comes with a simple, if not the best, server: `python -m SimpleHTTPServer 8080`
 
