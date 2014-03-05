@@ -46,3 +46,7 @@ Commit your changes!
 If you've forked the project on github then the hosting is already taken care of using github's [gh-pages](http://pages.github.com/#vanilla-step-1).
 
 Navigate to http://your-github-username.github.io/finda to view your new website.
+
+### Configure It
+
+To configure the elements on the page edit the [Configuration](wiki/Configuration).
