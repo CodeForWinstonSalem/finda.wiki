@@ -1,4 +1,4 @@
-To change visual elements of Finda the file `config.json` should be edited. Here is a explanation of different configuration options. 
+To change visual elements of Finda the file `config.json` should be edited. Here is a explanation of different configuration options.
 
 # config.geojson
 
@@ -74,6 +74,14 @@ boolean, if a field is a url it will be displayed as a hyperlink with either the
 #### image
 
 boolean, if present the value will be treated as the URL of an image.
+
+### styling of info boxes:
+
+The styles of the properties displayed inside the info boxes are configured in file `styles/properties.css`. Each property is represented by a css id of the same name:
+
+    #property_name { style... }
+
+
 
 ## search
 
