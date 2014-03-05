@@ -47,6 +47,6 @@ If you've forked the project on github then the hosting is already taken care of
 
 Navigate to http://your-github-username.github.io/finda to view your new website.
 
-### Configure It
+### Configure it
 
 To configure the elements on the page edit the [Configuration](Configuration).
