@@ -18,6 +18,14 @@ We get a lot of questions from newcomers about where to learn some of the pieces
 * [Homepage](http://getbootstrap.com/)
 * [Documentation](http://getbootstrap.com/css/)
 
+## jQuery (DOM mainipulation)
+* [Homepage](http://jquery.com/)
+* [Documentation](http://api.jquery.com/)
+
+## Lo-Dash (helper functions)
+* [Homepage](http://lodash.com/)
+* [Documentation](http://lodash.com/docs)
+
 ## Flight (Javascript framework)
 * [Homepage](http://flightjs.github.io/)
 * [Documentation](https://github.com/flightjs/flight/blob/master/README.md)
