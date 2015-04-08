@@ -1,9 +1,11 @@
-### Get your own copy of finda
+## Get your own copy of finda
 ![Fork via Github](wiki/../readme_img/fork.png)
 
-### Add your data
+## Add your data
 
-Finda can only read data formatted as [geojson](http://geojson.org/geojson-spec.html). If your data is on some other format (excel file, csv) you will need to convert it before using Finda.
+Finda can read data formatted as [geojson](http://geojson.org/geojson-spec.html) or data in [json](http://http://json.org/) format from [Socrata's Open Data Portal](http://www.socrata.com/products/open-data-portal/) through the [SODA API](http://dev.socrata.com/). If your data is on some other format (excel file, csv) you will need to convert it before using Finda.
+
+###Flat geojson
 
 To edit the data in Finda open the data.geojson file.
 
@@ -37,16 +39,31 @@ Inside the brackets add your own list of datapoints. Datapoints in geojson shoul
 
 ![Replace the data with your own 2](wiki/../readme_img/paste_data.png)
 
+Edit the [Configuration](Configuration) to specify the data type to be a flat file:
+
+    "data_type": "flat",
+    "geojson_source": "data.geojson"
+
 Commit your changes!
 
 ![Save your changes](wiki/../readme_img/commit.png)
 
-### Serve it
+###SODA data
+
+Edit the [Configuration](Configuration) to specify the data type to be a Socrata query:
+
+    "data_type": "soql",
+
+And then specify the soql query, for example, to get open building permits labelled "Roxbury" from the city of Boston.
+
+    "geojson_source": "https://data.cityofboston.gov/resource/msk6-43c6.json?$select=owner,address,permitnumber, worktype, permittypedescr, description, applicant, declared_valuation, issued_date, expiration_date, sq_feet, location &$where=city = 'Roxbury' AND owner IS NOT NULL AND status = 'OPEN' " 
+
+## Serve it
 
 If you've forked the project on github then the hosting is already taken care of using github's [gh-pages](http://pages.github.com/#vanilla-step-1).
 
 Navigate to http://your-github-username.github.io/finda to view your new website.
 
-### Configure it
+## Configure it
 
 To configure the elements on the page edit the [Configuration](Configuration).
