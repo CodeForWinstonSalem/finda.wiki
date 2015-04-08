@@ -108,6 +108,8 @@ Display a selector for all the elements with the given property.
 
 ## geojson_source
 
+    "data_type": "flat", 
     "geojson_source": "data.geojson"
 
-Filename for the data to display on the map.  Also supports HTTP(S) URLs to get data from elsewhere on the web.
+`data_type` specifies the type of the data, either `flat` geojson or a `soql` SODA query. 
+`geojson_source` specifies the data to display on the map. If `data_type` is `flat` this is either the name of the flat geojson file or an HTTP(S) URLs to get data from elsewhere on the web which is returned as geojson. If `data_type` is `soql` this a [Socrata query url](http://dev.socrata.com/)
