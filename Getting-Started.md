@@ -11,7 +11,7 @@ To edit the data in Finda open the data.geojson file.
 
 ![Open the data file](wiki/../readme_img/open_data_file.png)
 
-The geojson specification requires that objcts be stored in a FeatureCollection. An empty FeatureCollection looks like this:
+The geojson specification requires that objects be stored in a FeatureCollection. An empty FeatureCollection looks like this:
 
     {
       "type": "FeatureCollection",
