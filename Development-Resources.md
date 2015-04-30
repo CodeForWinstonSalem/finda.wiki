@@ -18,7 +18,7 @@ We get a lot of questions from newcomers about where to learn some of the pieces
 * [Homepage](http://getbootstrap.com/)
 * [Documentation](http://getbootstrap.com/css/)
 
-## jQuery (DOM mainipulation)
+## jQuery (DOM manipulation)
 * [Homepage](http://jquery.com/)
 * [Documentation](http://api.jquery.com/)
 
