@@ -70,11 +70,16 @@ node_modules/.bin/http-server
 
 Once you've started one of those programs, you should see Finda at [http://localhost:8080](http://localhost:8080)!
 
-### Testing
+### Installing dependencies
+
+In order to build and test the project, you'll need to download software packages (they are defined in package.json). Thankfully, node package manager (aka npm) does the hard work with a single command:
+
+    npm install
+
+### Testing (after installing dependencies)
+
 Finda comes with a set of unittests that you can run with Karma.
 
-#### Installing Karma
-    npm install -g karma
-
 #### Running the tests
-    karma server # starts a server which automatically runs the tests
+
+    npm run-script test
