@@ -3,7 +3,7 @@
 
 ## Add your data
 
-Finda can read data formatted as [geojson](http://geojson.org/geojson-spec.html) or data in [json](http://http://json.org/) format from [Socrata's Open Data Portal](http://www.socrata.com/products/open-data-portal/) through the [SODA API](http://dev.socrata.com/). If your data is on some other format (excel file, csv) you will need to convert it before using Finda.
+Finda can read data formatted as [geojson](http://geojson.org/geojson-spec.html) or data in [json](http://http://json.org/) format from [Socrata's Open Data Portal](https://www.socrata.com/products/open-data/) through the [SODA API](https://dev.socrata.com/docs/endpoints.html). If your data is on some other format (excel file, csv) you will need to convert it before using Finda.
 
 ###Flat geojson
 
